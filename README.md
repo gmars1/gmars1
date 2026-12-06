@@ -86,7 +86,7 @@ Backend engineer building reliable services, integrations, and developer tools.
   `Spring` `java` `microservices` `telegram` `kafka` `redis` `postgres`
 - **[Movies](https://github.com/gmars1/Movie_Recommender)** - Movie recommendation service.
   `Python` `django` 
-- **[Grocery List](https://github.com/gmars1/mobile_apps_kmp__showcase)** - Online grocery list.
+- **[Grocery List](https://github.com/gmars1/mobile_apps_kmp__showcase#grocerylist)** - Online grocery list.
   `Kotlin` `kmp`
 - **[Langs](https://github.com/gmars1/mobile_apps_kmp__showcase)** - Most frequent words per languages.
   `Kotlin` `kmp` 
