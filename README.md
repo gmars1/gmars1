@@ -21,7 +21,6 @@ gitlab
   <img src="https://leetcard.jacoblin.cool/fastasacheetah144?theme=nord&font=Mako"></img>
 </p>
 -->
-
 <!--
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white)
@@ -33,11 +32,8 @@ gitlab
 ![Js](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white)
 ![Swift](https://img.shields.io/badge/swift-%23F05138.svg?style=for-the-badge&logo=swift&logoColor=white)
 -->
-
 <!--![](https://github-readme-stats.vercel.app/api/top-langs/?username=gmars1&layout=compact&langs_count=15)-->
 <!--![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gmars1&layout=compact)-->
-
-
 <!--[![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=gmars1&langs_count=11&layout=compact&title_color=E7CFAA&text_color=E7CFAA&bg_color=0D1117&border_color=30363D&hide_border=true&hide_progress=true&custom_title=Top+Languages)](https://github.com/anuraghazra/github-readme-stats)
 
 <!--<details>
@@ -59,9 +55,6 @@ gitlab
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=gmars1&show_icons=true&locale=en" alt="gmars1" /></p>
 -->
-
-
-
 
 # Hi, I'm Marsel!
 
