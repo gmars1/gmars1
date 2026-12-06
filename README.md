@@ -56,6 +56,7 @@ gitlab
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=gmars1&show_icons=true&locale=en" alt="gmars1" /></p>
 -->
 
+<!--
 # Hi, I'm Marsel!
 
 Backend engineer building reliable services, integrations, and developer tools.
@@ -70,6 +71,7 @@ Backend engineer building reliable services, integrations, and developer tools.
 
 
 ---
+-->
 
 ## Projects
 
