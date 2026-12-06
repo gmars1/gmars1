@@ -45,8 +45,6 @@ gitlab
   <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=gmars1&langs_count=12&title_color=E7CFAA&text_color=E7CFAA&bg_color=0D1117&border_color=30363D&hide_border=true&custom_title=Stats" alt="Detailed Languages" />
 </details>-->
 
-.
-
 <!--<p align="left"> <img src="https://komarev.com/ghpvc/?username=gmars1&label=Profile views&color=0e75b6&style=flat" alt="gmars1" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=gmars1" alt="gmars1" /></a> </p>
