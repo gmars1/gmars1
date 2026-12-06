@@ -73,8 +73,6 @@ Backend engineer building reliable services, integrations, and developer tools.
 ---
 -->
 
-# Hi there!
-
 ## Projects
 
 - **[LinkTracker](https://github.com/gmars1/tbank__ab2024__2s)** - Microservices based application to track changes on sites with telegram client.
