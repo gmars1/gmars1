@@ -84,8 +84,6 @@ Backend engineer building reliable services, integrations, and developer tools.
 
 - **[LinkTracker](https://github.com/gmars1/tbank__ab2024__2s)** - Microservices based application to track changes on sites with telegram client.
   `Spring` `java` `microservices` `telegram` `kafka` `redis` `postgres`
-- **[Movies](https://github.com/gmars1/Movie_Recommender)** - Movie recommendation service.
-  `Python` `django` 
 - **[Grocery List](https://github.com/gmars1/mobile_apps_kmp__showcase#grocerylist)** - Online grocery list.
   `mobile: kotlin, kmp` `backend: go` `frontend: vue`
 - **[Langs](https://github.com/gmars1/mobile_apps_kmp__showcase)** - Most frequent words per languages.
