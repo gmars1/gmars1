@@ -64,3 +64,31 @@ gitlab
 
 
 
+
+# Hi, I'm Marsel!
+
+Backend engineer building reliable services, integrations, and developer tools.
+
+## Technologies
+
+- **Languages:** Java, Python, Rust, Go
+- **Frameworks:** Spring, FastAPI 
+- **Data and messaging:** PostgreSQL, Kafka, RabbitMQ, Redis
+- **Infrastructure:** Docker
+- **Observability:** OpenTelemetry, Prometheus, Grafana 
+
+
+---
+
+## Projects
+
+- **[LinkTracker](https://github.com/gmars1/tbank__ab2024__2s)** - Microservices based application to track changes on sites with telegram client.
+  `Spring` `java` `microservices` `telegram` `kafka` `redis` `postgres`
+- **[Movies](https://github.com/gmars1/Movie_Recommender)** - Movie recommendation service.
+  `Python` `django` 
+- **[Grocery List](https://github.com/gmars1/mobile_apps_kmp__showcase)** - Online grocery list.
+  `Kotlin` `kmp`
+- **[Langs](https://github.com/gmars1/mobile_apps_kmp__showcase)** - Most frequent words per languages.
+  `Kotlin` `kmp` 
+ 
+
